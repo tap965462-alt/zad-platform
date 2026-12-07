@@ -1,0 +1,2 @@
+
+NABTA mascot images folder
